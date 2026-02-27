@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+}
+
+body {
+    font-family: Arial;
+}
+
+/* Para css todos los elementos se consideran como una caja */
+.estilo {
+    background-color: darksalmon;
+
+    /* Cambiar el ancho y alto de un elemento */
+    width: 300px; /* Ancho */
+    height: auto; /* Alto */
+
+    /* Limitar ancho y alto */
+    /* Estas propiedades son idoneas cuando no queremos que el elemento se expanda */
+    /* max-width: 500px; Ancho maximo
+    max-height: 100px; Alto maximo
+
+    min-width: 200px; Ancho minimo
+    min-height: 100px; Alto minimo */
+}
+
+/* Capa del padding */
+.padding-shorthand {
+    background-color: darksalmon;
+
+    width: 300px;
+    height: auto;
+
+    /* padding */
+    /* padding-top: 80px;
+    padding-right: 100px;
+    padding-bottom: 30px;
+    padding-left: 50px; */
+
+    /* shorthand | abreviatura */
+    /* padding: top right bottom left; */
+    padding: 80px 50px 30px 100px;
+
+    /* padding: top/bottom right/left; */
+    /* padding: 80px 100px; */
+
+    /* padding: top right/left bottom; */
+    /* padding: 80px 100px 30px; */
+    
+    /* padding: top/left/bottom/right; */
+    /* padding: 100px; */
+}
+
+.title {
+    background-color: darksalmon;
+    width: 300px; /* Ancho */
+    height: auto; /* Alto */
+
+    margin: 40px;
+    padding: 20px;
+
+    /* 
+        color del borde
+        ancho del borde
+        estilo o tipo del borde
+    */
+    /* 
+        De las propiedades del borde minimo debe existir el estilo o tipo de borde
+    */
+    /* border-style: solid;
+    border-width: 20px;
+    border-color: purple; */
+
+    /* border: 20px solid purple; */
+
+    /* border-top-width: 20px;
+    border-right-width: 30px;
+    border-bottom-width: 50px;
+    border-left-width: 70px; */
+
+    /* border-width: top/bottom right/left; */
+    /* border-width: 80px 100px; */
+    
+    /* border-width: top right/left bottom; */
+    /* border-width: 80px 100px 30px; */
+    
+    /* border-width: top/left/bottom/right; */
+    /* border-width: 100px; */
+    
+    border-width: 30px;
+
+    /* border-top-style: dotted;
+    border-right-style: dashed;
+    border-bottom-style: double;
+    border-left-style: solid; */
+
+    /* border-style: top/bottom right/left; */
+    /* border-style: double dotted; */
+    
+    /* border-style: top right/left bottom; */
+    /* border-style: dotted dashed double; */
+    
+    /* border-style: top right bottom left; */
+    /* border-style: dotted dashed double solid; */
+    
+    /* border-style: top/left/bottom/right; */
+    /* border-style: solid; */
+
+    border-style: solid;
+
+    /* border-top-color: crimson;
+    border-right-color: orange;
+    border-bottom-color: yellow;
+    border-left-color: green; */
+
+    /* border-color: top/bottom right/left; */
+    /* border-color: purple orange; */
+    
+    /* border-color: top right/left bottom; */
+    /* border-color: purple orange yellow; */
+    
+    /* border-color: top right bottom left; */
+    /* border-color: purple orange yellow green; */
+    
+    /* border-color: top/left/bottom/right; */
+    /* border-color: purple; */
+
+    border-color: purple;
+
+    /* Shorthand */
+    /* En esta propiedad no importa el orden */
+    /* border: style color width; */
+    /* border: 30px seagreen dashed; */
+
+    /* Para manipular cada direccion del border */
+    border-top: 30px seagreen solid;
+    border-right: 30px orange dashed;
+    border-bottom: 30px rebeccapurple double;
+    border-left: 30px aquamarine dotted;
+}

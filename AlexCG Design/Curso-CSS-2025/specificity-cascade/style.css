@@ -1,0 +1,68 @@
+/* Cascada */
+/* .title {
+    color: crimson;
+    color: steelblue;
+} */
+
+/* .title {
+    font-family: Arial;
+    color: crimson;
+} */
+
+/* .title {
+    font-family: cursive;
+    color: steelblue;
+} */
+
+/* Especificidad */
+/* El selector que tiene el valor mas especifico es el que aplica los estilos */
+/* El selector id es el mas especifico en CSS */
+/* Valores por selector */
+/* Especificidad 100 - Selector ID */
+/* Especificidad 10 - Selector Clase, Selector de atributos, Pseudoclase */
+/* Especificidad 1 - Selector Tipo/Etiqueta, Pseudoelemento */
+/* Especificidad 0 - Selector Universal */
+
+/* No es recomendable hacer demasiado especifico el selector */
+
+/* Cuando dos selectores tienen la misma especificidad entonces aplica la cascada */
+/* No se recomienda usar los selectores por id en */
+/* .title {
+    color: steelblue;
+}
+
+#title {
+    color: crimson;
+}
+
+#title.title {
+    color: yellow;
+}
+
+h1 {
+    color: green
+}
+
+h1.title {
+    color: blueviolet;
+} */
+
+/* Herencia en CSS */
+/* Todos los descendientes heredan las propiedades del elemento padre */
+body {
+    color: slateblue;
+    font-family: cursive;
+}
+
+section {   
+    border: 5px solid steelblue;
+    font-family: Arial;
+}
+
+/* Existen propiedades que no se heredan por ejemplo: La propiedad border no se hereda */
+.title {
+    color: steelblue;
+    /* inherit obliga al padre a heredar las propiedades aun cuando estas no se hereden */
+    border: inherit;
+}
+

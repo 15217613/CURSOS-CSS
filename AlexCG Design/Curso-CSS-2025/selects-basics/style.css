@@ -1,0 +1,49 @@
+/* Selector Universal */
+/* Se usa para dar un estilo base a los elementos */
+* {
+    margin: 0;
+}
+
+/* Selector de tipo / nombre de etiqueta */
+body {
+    font-family: Arial;
+}
+
+li {
+    margin-bottom: 40px;
+    color: rebeccapurple;
+}
+
+/* Selector de Clase */
+/* .nombre-clase */
+.titulo-tarea {
+    padding-top: 40px;
+    font-size: 30px;
+    color: deeppink;
+}
+
+.tarea-principal {
+    background-color: aquamarine;
+    width: max-content;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.crimson {
+    color: crimson;
+}
+
+.🩵 {
+    color: royalblue;
+}
+
+/* Selector de ID */
+/* #nombre-id */
+#titulo-principal {
+    text-align: center;
+    border-bottom: 4px dashed mediumvioletred;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
